@@ -12,6 +12,9 @@ simulation/
 │   └── web/            # Vite + React 19 + TypeScript + RTK Query + Three.js
 ├── simulation-core/    # Python engine: simulator.py, analysis.py (~50 modules), server.py
 ├── docs/               # API.md, OPERATIONS.md, BAO_CAO_DO_AN.md, giải thích.md
+│   ├── project-guide/  # tài liệu kiến trúc & thiết kế hệ thống (đặc tả đích)
+│   ├── submission/     # bìa báo cáo (PDF) và slide bảo vệ (PPTX)
+│   └── assets/         # sơ đồ kiến trúc/toán-dùng trong báo cáo
 └── scripts/dev.mjs     # launcher dev: chạy đồng thời 3 tiến trình
 ```
 
